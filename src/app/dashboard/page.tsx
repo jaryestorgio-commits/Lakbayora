@@ -6,6 +6,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { LogoutButton } from "@/components/logout-button";
 import { createClient } from "@/lib/supabase/server";
+import { DynamicHTMLPreludeState } from "next/dist/server/app-render/postponed-state";
 
 export const metadata: Metadata = {
   title: "Learner dashboard",
